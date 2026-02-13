@@ -1,0 +1,33 @@
+{
+  "name": "bybit-screener",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "start": "npm run dev --prefix client",
+    "start:all": "concurrently -k -n server,client -c cyan,green \"npm run dev:server\" \"npm run start\"",
+    "dev": "npm run dev --prefix client",
+    "dev:client": "npm run dev --prefix client",
+    "dev:server": "npm run dev --prefix server",
+    "build": "npm install --prefix client && cd client && npm run build",
+    "install:all": "npm install && npm install --prefix client && npm install --prefix server",
+    "vercel-build": "npm install --prefix client && cd client && npm run build"
+  },
+  "dependencies": {
+    "lightweight-charts": "^4.1.0",
+    "lucide-react": "^0.344.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-router-dom": "^6.22.0",
+    "zustand": "^4.5.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.2.3",
+    "@types/react": "^18.2.55",
+    "@types/react-dom": "^18.2.19",
+    "@vitejs/plugin-react": "^4.2.1",
+    "concurrently": "^9.1.0",
+    "typescript": "^5.3.3",
+    "vite": "^5.1.0"
+  }
+}
